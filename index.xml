@@ -6,8 +6,15 @@
     <description>Recent content on Robert Brainrot</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 18 Oct 2025 02:26:58 +0600</lastBuildDate>
+    <lastBuildDate>Tue, 21 Oct 2025 03:52:37 +0600</lastBuildDate>
     <atom:link href="https://robertrot.me/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Amazon AWS is down. Huge impact on global internet useges</title>
+      <link>https://robertrot.me/aws-down/</link>
+      <pubDate>Tue, 21 Oct 2025 03:52:37 +0600</pubDate>
+      <guid>https://robertrot.me/aws-down/</guid>
+      <description>&lt;p&gt;Recently Aamzone Web Services faced a significant outage that disrupted widely used applications. This incident put light on the critical nature of cloud services and the implications of their downtime across various industries.&lt;/p&gt;&#xA;&lt;h2 id=&#34;cause-of-outage&#34;&gt;Cause of Outage&lt;/h2&gt;&#xA;&lt;p&gt;AWS &lt;strong&gt;&lt;a href=&#34;https://health.aws.amazon.com/health/status?eventID=arn:aws:health:us-east-1::event/MULTIPLE_SERVICES/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE/AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_BA540_514A652BE1A&#34;&gt;reported&lt;/a&gt;&lt;/strong&gt; the issue at 12:11 AM PDT with increased error rates and latencies for multiple services in US-EAST-1, Amazon’s Northern Virginia region. By 1:26 AM PDT, &lt;a href=&#34;https://www.theregister.com/2025/10/20/amazon_aws_outage/&#34;&gt;&lt;/a&gt;significant error rates were confirmed for DynamoDB, Amazon’s database system. Engineers &lt;a href=&#34;https://www.theregister.com/2025/10/20/amazon_aws_outage/&#34;&gt;&lt;/a&gt;identified the root cause as DNS resolution problems with the DynamoDB API endpoint.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Village Market Blaze in Bangladesh: Courage and Quick Action Save Lives Amid Chaos</title>
       <link>https://robertrot.me/fire-in-village-market-bangladesh/</link>
